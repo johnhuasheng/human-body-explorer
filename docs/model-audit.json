@@ -1,0 +1,168 @@
+{
+  "structures": 2106,
+  "highTriangles": 4815396,
+  "liteTriangles": 1613347,
+  "files": [
+    {
+      "file": "cardiac-lite.glb",
+      "bytes": 6064384,
+      "meshes": 1021,
+      "triangles": 536023
+    },
+    {
+      "file": "cardiac.glb",
+      "bytes": 12782104,
+      "meshes": 1021,
+      "triangles": 1363386
+    },
+    {
+      "file": "digestive-lite.glb",
+      "bytes": 439040,
+      "meshes": 82,
+      "triangles": 34022
+    },
+    {
+      "file": "digestive.glb",
+      "bytes": 1092196,
+      "meshes": 82,
+      "triangles": 106740
+    },
+    {
+      "file": "endocrine-lite.glb",
+      "bytes": 36264,
+      "meshes": 4,
+      "triangles": 3274
+    },
+    {
+      "file": "endocrine.glb",
+      "bytes": 77304,
+      "meshes": 4,
+      "triangles": 8034
+    },
+    {
+      "file": "immune-lite.glb",
+      "bytes": 22532,
+      "meshes": 3,
+      "triangles": 1908
+    },
+    {
+      "file": "immune.glb",
+      "bytes": 35212,
+      "meshes": 3,
+      "triangles": 3410
+    },
+    {
+      "file": "muscular-lite.glb",
+      "bytes": 6377928,
+      "meshes": 431,
+      "triangles": 593466
+    },
+    {
+      "file": "muscular.glb",
+      "bytes": 18626496,
+      "meshes": 431,
+      "triangles": 1888794
+    },
+    {
+      "file": "nervous-lite.glb",
+      "bytes": 1305444,
+      "meshes": 143,
+      "triangles": 116944
+    },
+    {
+      "file": "nervous.glb",
+      "bytes": 4300396,
+      "meshes": 143,
+      "triangles": 441324
+    },
+    {
+      "file": "reproductive-lite.glb",
+      "bytes": 54408,
+      "meshes": 12,
+      "triangles": 4028
+    },
+    {
+      "file": "reproductive.glb",
+      "bytes": 80036,
+      "meshes": 12,
+      "triangles": 7184
+    },
+    {
+      "file": "respiratory-lite.glb",
+      "bytes": 670764,
+      "meshes": 107,
+      "triangles": 56022
+    },
+    {
+      "file": "respiratory.glb",
+      "bytes": 2527500,
+      "meshes": 107,
+      "triangles": 258984
+    },
+    {
+      "file": "sensory-lite.glb",
+      "bytes": 170092,
+      "meshes": 14,
+      "triangles": 15592
+    },
+    {
+      "file": "sensory.glb",
+      "bytes": 573960,
+      "meshes": 14,
+      "triangles": 58944
+    },
+    {
+      "file": "skeletal-lite.glb",
+      "bytes": 2535620,
+      "meshes": 277,
+      "triangles": 231822
+    },
+    {
+      "file": "skeletal.glb",
+      "bytes": 5746600,
+      "meshes": 277,
+      "triangles": 599442
+    },
+    {
+      "file": "skin-lite.glb",
+      "bytes": 181384,
+      "meshes": 6,
+      "triangles": 15348
+    },
+    {
+      "file": "skin.glb",
+      "bytes": 781620,
+      "meshes": 6,
+      "triangles": 69210
+    },
+    {
+      "file": "urinary-lite.glb",
+      "bytes": 54872,
+      "meshes": 6,
+      "triangles": 4898
+    },
+    {
+      "file": "urinary.glb",
+      "bytes": 97744,
+      "meshes": 6,
+      "triangles": 9944
+    }
+  ],
+  "studies": [
+    {
+      "file": "studies/heart.glb",
+      "bytes": 1584644,
+      "meshes": 130,
+      "triangles": 152544,
+      "geometryMatchesSystemFiles": true
+    },
+    {
+      "file": "studies/lungs.glb",
+      "bytes": 2479824,
+      "meshes": 9,
+      "triangles": 256416,
+      "geometryMatchesSystemFiles": true
+    }
+  ],
+  "boundsToleranceMeters": 0.004
+}
