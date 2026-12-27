@@ -1,3 +1,21 @@
+# 生命之躯 · 人体探索博物馆
+
+旋转和缩放三维解剖模型，分层观察骨骼、肌肉与内脏的相对位置，结合解剖图版学习人体结构。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/human-body-explorer/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/human-body-explorer/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [模型与图版](https://github.com/johnhuasheng/human-body-explorer/tree/main/public)
+- [项目文档](https://github.com/johnhuasheng/human-body-explorer/tree/main/docs)
+- [交互源码](https://github.com/johnhuasheng/human-body-explorer/tree/main/src)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 生命之躯 · Human Body Explorer
 
 本地运行的交互式三维人体解剖博物馆。首页直接打开成年男性参考标本，默认教学视图移除部分前胸和腹壁表面，便于同时观察骨、肌与内脏。
